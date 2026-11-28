@@ -2,7 +2,7 @@
 
 # BoolCAD
 
-**BoolCAD：面向布尔运算的粒子重建与网格优化**
+**BoolCAD：面向 CAD 模型特征保持的高质量布尔表面生成**
 
 BoolCAD 通过对两个三角网格表面进行粒子采样、提取交线约束、将粒子投影到布尔结果表面，并使用 L-BFGS 优化粒子分布与法向一致性，重建两个网格之间的布尔运算结果。
 
@@ -68,3 +68,7 @@ BoolCAD.exe <模型A> <模型B> [采样数] [运算类型] [FACTORY_DECAY] [FACT
 ```
 
 示例输入网格位于 `data/` 目录。程序只保存最终优化后的 `.xyz` 点云，输出到带时间戳的目录；运行过程中不生成中间文件，也不输出控制台日志。运行结束后会显示最终文件路径、实际点数和总运行时间。
+
+## Blender 插件 Release
+
+[GitHub Releases](https://github.com/longwuya/BoolCAD/releases) 页面提供 BoolCAD 的 Blender 插件，可在 Blender 中直接使用 BoolCAD。

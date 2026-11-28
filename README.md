@@ -2,7 +2,7 @@
 
 # BoolCAD
 
-**BoolCAD: Boolean-Aware Particle Reconstruction and Mesh Optimization**
+**BoolCAD: Quality-Aware Boolean Surface Generation for CAD Models with Feature Preservation**
 
 BoolCAD reconstructs the result of Boolean operations on two triangle meshes by sampling surface particles, extracting intersection constraints, projecting particles onto the resulting surface, and minimizing a combined distribution and normal-consistency energy with L-BFGS.
 
@@ -68,3 +68,7 @@ Run this example from the repository root:
 ```
 
 Example input meshes are available in `data/`. Only the final optimized `.xyz` point cloud is saved, in a timestamped output directory. The program produces no intermediate files or console logs during execution; when finished, it prints the output path, actual point count, and total runtime.
+
+## Blender Add-on Release
+
+The [GitHub Releases](https://github.com/longwuya/BoolCAD/releases) page provides the BoolCAD Blender add-on, allowing BoolCAD to be used directly from Blender.
